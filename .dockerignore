@@ -1,0 +1,33 @@
+# Secrets and local-only configuration: never part of the build context
+.env
+.env.*
+!.env.example
+*credentials*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+application-local*.properties
+application-local*.yml
+
+# Version control, IDE and tool state
+.git
+.gitignore
+.gitattributes
+.idea
+*.iml
+.vscode
+.codemie
+
+# Build output and generated files
+target
+build
+*.log
+HELP.md
+
+# Not needed to build the image
+docs
+src/test
+Dockerfile
+.dockerignore

@@ -1,0 +1,170 @@
+{
+ "account": {
+  "name": "Savings",
+  "type": "BANK",
+  "openingBalance": 1500.5,
+  "currency": "INR",
+  "description": "Main",
+  "isActive": true
+ },
+ "account2": {
+  "name": "Wallet",
+  "type": "WALLET",
+  "openingBalance": 0,
+  "currency": "INR",
+  "description": "",
+  "isActive": true
+ },
+ "transactionExpense": {
+  "type": "EXPENSE",
+  "title": "Groceries",
+  "amount": 250.75,
+  "categoryId": "@expense",
+  "accountId": "@account",
+  "date": "2026-06-10",
+  "description": "",
+  "status": "completed"
+ },
+ "transactionIncome": {
+  "type": "INCOME",
+  "title": "Salary",
+  "amount": 85000,
+  "categoryId": "@income",
+  "accountId": "@account",
+  "date": "2026-06-01",
+  "description": "June",
+  "status": "completed"
+ },
+ "transfer": {
+  "fromAccountId": "@account",
+  "toAccountId": "@account2",
+  "amount": 100.25,
+  "date": "2026-06-11",
+  "description": "Top up"
+ },
+ "budgetMonthly": {
+  "name": "Food",
+  "categoryId": "@expense",
+  "amount": 9000,
+  "period": "MONTHLY",
+  "month": 6,
+  "year": 2026,
+  "startDate": "2026-06-01",
+  "endDate": "2026-06-30",
+  "alertThreshold": 80
+ },
+ "budgetYearly": {
+  "name": "Annual",
+  "categoryId": "@expense",
+  "amount": 36000,
+  "period": "YEARLY",
+  "month": null,
+  "year": 2026,
+  "startDate": "2026-01-01",
+  "endDate": "2026-12-31",
+  "alertThreshold": 75
+ },
+ "recurringExpense": {
+  "type": "EXPENSE",
+  "title": "Gym",
+  "description": "",
+  "amount": 4500,
+  "categoryId": "@expense",
+  "accountId": "@account",
+  "frequency": "QUARTERLY",
+  "startDate": "2099-01-01",
+  "endDate": null
+ },
+ "recurringIncome": {
+  "type": "INCOME",
+  "title": "Rent",
+  "description": "Flat",
+  "amount": 15000,
+  "categoryId": "@income",
+  "accountId": "@account",
+  "frequency": "MONTHLY",
+  "startDate": "2099-01-01",
+  "endDate": "2099-12-31"
+ },
+ "bill": {
+  "name": "Power",
+  "amount": 2600.5,
+  "categoryId": "@expense",
+  "accountId": "@account",
+  "dueDate": "2026-07-10",
+  "startDate": "2026-07-10",
+  "frequency": "MONTHLY",
+  "notes": "n",
+  "status": "PENDING",
+  "paidDate": null
+ },
+ "goalCreate": {
+  "name": "Laptop",
+  "description": "",
+  "targetAmount": 90000,
+  "targetDate": "2099-01-01",
+  "category": "ELECTRONICS",
+  "priority": "MEDIUM",
+  "accountId": null,
+  "currentAmount": 250
+ },
+ "goalUpdate": {
+  "name": "Laptop 2",
+  "description": "x",
+  "targetAmount": 95000,
+  "targetDate": "2099-02-01",
+  "category": "GENERAL",
+  "priority": "HIGH",
+  "accountId": "@account"
+ },
+ "contribution": {
+  "type": "CONTRIBUTION",
+  "amount": 500,
+  "date": "2026-06-12",
+  "accountId": "@account",
+  "notes": "top-up",
+  "requestId": "req-1"
+ },
+ "withdrawal": {
+  "type": "WITHDRAWAL",
+  "amount": 100.5,
+  "date": "2026-06-13",
+  "accountId": null,
+  "notes": "",
+  "requestId": "req-2"
+ },
+ "category": {
+  "name": "Gifts",
+  "type": "EXPENSE",
+  "color": "#112233"
+ },
+ "settings": {
+  "profile": {
+   "fullName": "Asha",
+   "email": "a@x.io",
+   "phone": "+91 98765 43210",
+   "avatarUrl": "https://example.com/a.png"
+  },
+  "appearance": {
+   "theme": "dark"
+  },
+  "regional": {
+   "currency": "USD",
+   "dateFormat": "YYYY-MM-DD",
+   "weekStartsOn": 0
+  },
+  "notifications": {
+   "billReminders": true,
+   "overdueBills": true,
+   "budgetWarnings": true,
+   "goalReminders": true,
+   "recurringReminders": true
+  },
+  "preferences": {
+   "dashboardRange": "PREVIOUS_MONTH",
+   "transactionSort": "highest",
+   "landingPage": "/budgets",
+   "density": "compact"
+  }
+ }
+}
